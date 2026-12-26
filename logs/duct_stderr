@@ -1,0 +1,76 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-26 13:38:01,178 [    INFO] Validating 47 files
+2026-12-26 13:38:12,955 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-26 13:38:13,131 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-26 13:38:13,132 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-26 13:38:13,365 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-26 13:38:13,729 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-26 13:38:13,769 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-26 13:38:13,924 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-26 13:38:13,947 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-26 13:38:13,987 [    INFO] [1/47] sub-T5-held-in-calib/sub-T5-held-in-calib_ses-20220901.nwb: OK
+2026-12-26 13:38:14,016 [    INFO] [2/47] sub-T5-held-in-calib/sub-T5-held-in-calib_ses-20221018.nwb: OK
+2026-12-26 13:38:14,063 [    INFO] [3/47] sub-T5-held-in-calib/sub-T5-held-in-calib_ses-20220613.nwb: OK
+2026-12-26 13:38:14,339 [    INFO] [4/47] sub-T5-held-in-calib/sub-T5-held-in-calib_ses-20221215.nwb: OK
+2026-12-26 13:38:14,656 [    INFO] [5/47] sub-T5-held-in-calib/sub-T5-held-in-calib_ses-20221101.nwb: OK
+2026-12-26 13:38:14,679 [    INFO] [6/47] sub-T5-held-in-calib/sub-T5-held-in-calib_ses-20221025.nwb: OK
+2026-12-26 13:38:14,731 [    INFO] [7/47] sub-T5-held-in-calib/sub-T5-held-in-calib_ses-20220518.nwb: OK
+2026-12-26 13:38:14,891 [    INFO] [8/47] sub-T5-held-in-calib/sub-T5-held-in-calib_ses-20220929.nwb: OK
+2026-12-26 13:38:16,745 [    INFO] [9/47] sub-T5-held-in-calib/sub-T5-held-in-calib_ses-20220615.nwb: OK
+2026-12-26 13:38:16,970 [    INFO] [10/47] sub-T5-held-in-calib/sub-T5-held-in-calib_ses-20220523.nwb: OK
+2026-12-26 13:38:17,228 [    INFO] [11/47] sub-T5-held-in-calib/sub-T5-held-in-calib_ses-20221208.nwb: OK
+2026-12-26 13:38:17,240 [    INFO] [12/47] sub-T5-held-in-calib/sub-T5-held-in-calib_ses-20221027.nwb: OK
+2026-12-26 13:38:17,355 [    INFO] [13/47] sub-T5-held-in-calib/sub-T5-held-in-calib_ses-20230228.nwb: OK
+2026-12-26 13:38:17,654 [    INFO] [14/47] sub-T5-held-in-calib/sub-T5-held-in-calib_ses-20220525.nwb: OK
+2026-12-26 13:38:17,722 [    INFO] [15/47] sub-T5-held-in-calib/sub-T5-held-in-calib_ses-20221006.nwb: OK
+2026-12-26 13:38:17,761 [    INFO] [16/47] sub-T5-held-in-calib/sub-T5-held-in-calib_ses-20220601.nwb: OK
+2026-12-26 13:38:19,426 [    INFO] [17/47] sub-T5-held-in-calib/sub-T5-held-in-calib_ses-20220608.nwb: OK
+2026-12-26 13:38:19,446 [    INFO] [18/47] sub-T5-held-in-calib/sub-T5-held-in-calib_ses-20220603.nwb: OK
+2026-12-26 13:38:19,792 [    INFO] [19/47] sub-T5-held-in-calib/sub-T5-held-in-calib_ses-20220606.nwb: OK
+2026-12-26 13:38:19,873 [    INFO] [20/47] sub-T5-held-in-minival/sub-T5-held-in-minival_ses-20221208.nwb: OK
+2026-12-26 13:38:19,889 [    INFO] [21/47] sub-T5-held-in-calib/sub-T5-held-in-calib_ses-20221103.nwb: OK
+2026-12-26 13:38:20,188 [    INFO] [22/47] sub-T5-held-in-minival/sub-T5-held-in-minival_ses-20220615.nwb: OK
+2026-12-26 13:38:20,282 [    INFO] [23/47] sub-T5-held-in-calib/sub-T5-held-in-calib_ses-20220622.nwb: OK
+2026-12-26 13:38:20,340 [    INFO] [24/47] sub-T5-held-in-minival/sub-T5-held-in-minival_ses-20221101.nwb: OK
+2026-12-26 13:38:21,986 [    INFO] [25/47] sub-T5-held-in-minival/sub-T5-held-in-minival_ses-20221006.nwb: OK
+2026-12-26 13:38:22,200 [    INFO] [26/47] sub-T5-held-in-minival/sub-T5-held-in-minival_ses-20220518.nwb: OK
+2026-12-26 13:38:22,214 [    INFO] [27/47] sub-T5-held-in-minival/sub-T5-held-in-minival_ses-20221103.nwb: OK
+2026-12-26 13:38:22,461 [    INFO] [28/47] sub-T5-held-in-minival/sub-T5-held-in-minival_ses-20221215.nwb: OK
+2026-12-26 13:38:22,516 [    INFO] [29/47] sub-T5-held-in-minival/sub-T5-held-in-minival_ses-20220901.nwb: OK
+2026-12-26 13:38:22,806 [    INFO] [30/47] sub-T5-held-in-minival/sub-T5-held-in-minival_ses-20220606.nwb: OK
+2026-12-26 13:38:22,974 [    INFO] [31/47] sub-T5-held-in-minival/sub-T5-held-in-minival_ses-20220525.nwb: OK
+2026-12-26 13:38:23,267 [    INFO] [32/47] sub-T5-held-in-minival/sub-T5-held-in-minival_ses-20230228.nwb: OK
+2026-12-26 13:38:24,451 [    INFO] [33/47] sub-T5-held-in-minival/sub-T5-held-in-minival_ses-20220622.nwb: OK
+2026-12-26 13:38:24,752 [    INFO] [34/47] sub-T5-held-in-minival/sub-T5-held-in-minival_ses-20220523.nwb: OK
+2026-12-26 13:38:24,866 [    INFO] [35/47] sub-T5-held-in-minival/sub-T5-held-in-minival_ses-20220608.nwb: OK
+2026-12-26 13:38:25,061 [    INFO] [36/47] sub-T5-held-in-minival/sub-T5-held-in-minival_ses-20220929.nwb: OK
+2026-12-26 13:38:25,174 [    INFO] [37/47] sub-T5-held-in-minival/sub-T5-held-in-minival_ses-20220601.nwb: OK
+2026-12-26 13:38:25,195 [    INFO] [38/47] sub-T5-held-in-minival/sub-T5-held-in-minival_ses-20220603.nwb: OK
+2026-12-26 13:38:25,677 [    INFO] [39/47] sub-T5-held-in-minival/sub-T5-held-in-minival_ses-20221025.nwb: OK
+2026-12-26 13:38:25,718 [    INFO] [40/47] sub-T5-held-in-minival/sub-T5-held-in-minival_ses-20221027.nwb: OK
+2026-12-26 13:38:26,953 [    INFO] [41/47] sub-T5-held-in-minival/sub-T5-held-in-minival_ses-20220613.nwb: OK
+2026-12-26 13:38:27,193 [    INFO] [42/47] sub-T5-held-in-minival/sub-T5-held-in-minival_ses-20221018.nwb: OK
+2026-12-26 13:38:27,259 [    INFO] [43/47] sub-T5-held-out-calib/sub-T5-held-out-calib_ses-20230531.nwb: OK
+2026-12-26 13:38:27,405 [    INFO] [44/47] sub-T5-held-out-calib/sub-T5-held-out-calib_ses-20230417.nwb: OK
+2026-12-26 13:38:27,669 [    INFO] [45/47] sub-T5-held-out-calib/sub-T5-held-out-calib_ses-20230816.nwb: OK
+2026-12-26 13:38:27,715 [    INFO] [46/47] sub-T5-held-out-calib/sub-T5-held-out-calib_ses-20230628.nwb: OK
+2026-12-26 13:38:28,030 [    INFO] [47/47] sub-T5-held-out-calib/sub-T5-held-out-calib_ses-20231009.nwb: OK
+2026-12-26 13:38:29,181 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 47
+By severity:
+  INFO: 47
+By validator:
+  dandi: 47
+By standard:
+  DANDI-LAYOUT: 47
+2026-12-26 13:38:29,181 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.26-13.37.58Z-4006.log
+2026-12-26 13:38:29,893 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.26-13.38.29Z-15839.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
